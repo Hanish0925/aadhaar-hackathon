@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (do NOT push raw data)
+data/raw/
+data/interim/
+*.csv
+
+# OS
+.DS_Store
+
+# Env
+.env
+	
